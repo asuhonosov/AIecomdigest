@@ -1,0 +1,530 @@
+[
+  {
+    "channel_id": 1943579488,
+    "title": "LLM под капотом",
+    "username": "llm_under_hood",
+    "url": "https://t.me/llm_under_hood",
+    "total_score": 60,
+    "ai_relevance": 100,
+    "ecom_relevance": 10,
+    "tags": [
+      "llm",
+      "agents",
+      "feedback_loop",
+      "coding",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "использование LLM и AI-агентов в разработке",
+      "эксперименты с AI-системами",
+      "оптимизация работы с LLM",
+      "технические кейсы внедрения AI",
+      "тренды в области AI-агентов и инструментов"
+    ],
+    "rationale": "Канал фокусируется на технических аспектах работы с LLM и AI-агентами, описывает эксперименты, кейсы внедрения и тренды в области AI. Темы e-commerce, платежей и ритейла практически не затрагиваются.",
+    "last_activity_at": "1768734823000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1720833502,
+    "title": "Data Secrets",
+    "username": "data_secrets",
+    "url": "https://t.me/data_secrets",
+    "total_score": 60,
+    "ai_relevance": 100,
+    "ecom_relevance": 10,
+    "tags": [
+      "ml",
+      "llm",
+      "product",
+      "news",
+      "agents",
+      "partnerships"
+    ],
+    "topics": [
+      "релизы и обновления AI-моделей",
+      "партнёрства и инвестиции в сфере AI",
+      "новые AI-продукты и сервисы",
+      "эксперименты с AI",
+      "события в крупных AI-компаниях (OpenAI, Anthropic и др.)"
+    ],
+    "rationale": "Канал фокусируется на новостях и событиях в сфере искусственного интеллекта: релизы моделей, партнёрства, новые продукты и эксперименты. Темы e-commerce, платежей и ритейла практически не затрагиваются.",
+    "last_activity_at": "1768713878000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1925210199,
+    "title": "AI для продакта 🧠🚀",
+    "username": "aiforproduct",
+    "url": "https://t.me/aiforproduct",
+    "total_score": 60,
+    "ai_relevance": 100,
+    "ecom_relevance": 10,
+    "tags": [
+      "ai",
+      "agents",
+      "llm",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "ИИ-агенты",
+      "использование AI в разработке",
+      "промпты и работа с языковыми моделями",
+      "новые AI-инструменты",
+      "тренды в области AI"
+    ],
+    "rationale": "Канал сосредоточен на новостях и практиках в сфере ИИ: обсуждаются AI-агенты, инструменты для работы с языковыми моделями, техники промпт-инжиниринга и тренды в области AI. Темы e-commerce, платежей и ритейла практически не затрагиваются.",
+    "last_activity_at": "1768576684000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1304350742,
+    "title": "make sense podcast",
+    "username": "mspodcast",
+    "url": "https://t.me/mspodcast",
+    "total_score": 60,
+    "ai_relevance": 85,
+    "ecom_relevance": 30,
+    "tags": [
+      "llm",
+      "agents",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "внедрение LLM",
+      "AI-агенты",
+      "промпт-инжиниринг",
+      "эволюция навыков в эпоху AI",
+      "продуктовая стратегия"
+    ],
+    "rationale": "Канал фокусируется на обсуждениях, связанных с AI — внедрением LLM, разработкой AI-агентов, промпт-инжинирингом. Темы e-commerce присутствуют фрагментарно, в основном в контексте общих рассуждений о продуктах.",
+    "last_activity_at": "1768462529000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 2355305892,
+    "title": "Всеволод Викулин | AI разбор",
+    "username": "vikulin_ai",
+    "url": "https://t.me/vikulin_ai",
+    "total_score": 60,
+    "ai_relevance": 100,
+    "ecom_relevance": 10,
+    "tags": [
+      "ml",
+      "llm",
+      "agents",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "внедрение AI",
+      "оценка эффективности LLM",
+      "методика работы с AI-проектами",
+      "AI-агенты",
+      "кейсы внедрения AI"
+    ],
+    "rationale": "Канал сосредоточен на темах, связанных с AI: внедрение моделей, оценка их эффективности, работа с LLM и AI-агентами. Упоминаний о e-commerce, платежах или ритейле практически нет.",
+    "last_activity_at": "1768375619000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 2508714323,
+    "title": "Внутри AI | Кейсы ИИ Агентов в бизнесе",
+    "username": "inside_ai_tech",
+    "url": "https://t.me/inside_ai_tech",
+    "total_score": 60,
+    "ai_relevance": 100,
+    "ecom_relevance": 10,
+    "tags": [
+      "llm",
+      "ml",
+      "agents",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "тренды в области LLM",
+      "развитие AI-агентов",
+      "оценка качества RAG-систем",
+      "новые AI-модели и технологии"
+    ],
+    "rationale": "Канал фокусируется на новостях и трендах в сфере ИИ, включая развитие LLM, AI-агентов и технологий работы с данными. Упоминаний о e-commerce, платежах или ритейле практически нет.",
+    "last_activity_at": "1768209333000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1184546427,
+    "title": "e/acc",
+    "username": "cryptoEssay",
+    "url": "https://t.me/cryptoEssay",
+    "total_score": 61,
+    "ai_relevance": 95,
+    "ecom_relevance": 20,
+    "tags": [
+      "agents",
+      "llm",
+      "ml",
+      "product",
+      "news",
+      "agentic"
+    ],
+    "topics": [
+      "развитие AI-агентов",
+      "персональные операционные системы на базе AI",
+      "использование LLM в работе и бизнесе",
+      "архитектура AI-систем",
+      "автоматизация бизнес-процессов с помощью AI"
+    ],
+    "rationale": "Канал фокусируется на темах, связанных с AI-агентами, LLM, автоматизацией процессов и построением персональных и бизнес-систем на базе ИИ. Упоминаний о e-commerce, платежах или ритейле практически нет.",
+    "last_activity_at": "1768641063000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1593715747,
+    "title": "MWS AI",
+    "username": "mtsai",
+    "url": "https://t.me/mtsai",
+    "total_score": 61,
+    "ai_relevance": 95,
+    "ecom_relevance": 20,
+    "tags": [
+      "ai",
+      "agents",
+      "llm",
+      "product",
+      "news",
+      "research"
+    ],
+    "topics": [
+      "исследования в области ИИ",
+      "ИИ-агенты и их применение",
+      "генеративные модели и их оптимизация",
+      "применение ИИ в различных отраслях",
+      "рынки ИИ-решений и фриланс в сфере ИИ"
+    ],
+    "rationale": "Канал фокусируется на новостях и исследованиях в сфере ИИ, включая разработку ИИ-агентов, оптимизацию LLM и применение ИИ в разных отраслях. Темы e-commerce, платежей и ритейла практически не затрагиваются.",
+    "last_activity_at": "1768561583000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1356905917,
+    "title": "Ex-ya и Ya: вакансии",
+    "username": "",
+    "url": "",
+    "total_score": 64,
+    "ai_relevance": 60,
+    "ecom_relevance": 70,
+    "tags": [
+      "payments",
+      "fintech",
+      "ml",
+      "llm",
+      "product"
+    ],
+    "topics": [
+      "вакансии в IT-компаниях",
+      "разработка платёжных сервисов",
+      "AI-платформы и модели",
+      "управление доходами от in-app покупок"
+    ],
+    "rationale": "Канал содержит вакансии, связанные с разработкой платёжных сервисов (Ozon) и AI-платформ (Recraft.ai), а также с управлением доходами от in-app покупок (Adapty). Это обеспечивает умеренную релевантность по обоим основным направлениям — AI и e-commerce/fintech.",
+    "last_activity_at": "1768561409000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1457138589,
+    "title": "Дизраптор",
+    "username": "disruptors_official",
+    "url": "https://t.me/disruptors_official",
+    "total_score": 65,
+    "ai_relevance": 85,
+    "ecom_relevance": 40,
+    "tags": [
+      "ai",
+      "llm",
+      "agents",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "использование ИИ в бизнесе",
+      "новые ИИ-продукты и инструменты",
+      "кейсы применения ИИ",
+      "агентские ИИ-решения"
+    ],
+    "rationale": "Канал активно освещает новости и кейсы из сферы ИИ, включая инструменты вроде Claude Cowork и анализ использования LLM в компаниях. Элементы e-commerce и платежей присутствуют фрагментарно (например, упоминание платёжного приложения в Китае), но не являются основными.",
+    "last_activity_at": "1768721777000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1247069196,
+    "title": "Funtech News",
+    "username": "",
+    "url": "",
+    "total_score": 65,
+    "ai_relevance": 85,
+    "ecom_relevance": 40,
+    "tags": [
+      "ai",
+      "llm",
+      "product",
+      "news",
+      "agents"
+    ],
+    "topics": [
+      "использование ИИ в сервисах Яндекса",
+      "запуски AI-функций",
+      "тестирование AI-ассистентов",
+      "новые технологические возможности в медиасервисах"
+    ],
+    "rationale": "Канал освещает внедрение ИИ-технологий в различные сервисы Яндекса (Афиша, Музыка, Радио и др.), включая AI-ассистентов и генеративные модели. При этом прямая связь с e-commerce и платежами минимальна — акцент на медиа и развлечения.",
+    "last_activity_at": "1768566858000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1325886015,
+    "title": "42 секунды",
+    "username": "ftsec",
+    "url": "https://t.me/ftsec",
+    "total_score": 68,
+    "ai_relevance": 75,
+    "ecom_relevance": 60,
+    "tags": [
+      "ai",
+      "fintech",
+      "partnerships",
+      "marketplaces",
+      "ml",
+      "llm",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "инвестиции в AI-стартапы",
+      "развитие ИИ-инфраструктуры",
+      "рыночные сделки и партнёрства в сфере финтеха и ритейла",
+      "новые продукты и тарифы в сфере AI",
+      "динамика рынка смартфонов и чипов",
+      "расходы стриминговых сервисов на контент"
+    ],
+    "rationale": "Канал охватывает новости об ИИ-стартапах, инвестициях в AI и развитии ИИ-инфраструктуры, а также содержит информацию о финтех-сервисах, партнёрствах в ритейле и рыночных сигналах в e-commerce. Значительная часть контента связана с AI, но есть и существенный блок про e-commerce и платежи.",
+    "last_activity_at": "1768732379000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1868397050,
+    "title": "Паша AI AI AI",
+    "username": "pashaaiaiai",
+    "url": "https://t.me/pashaaiaiai",
+    "total_score": 68,
+    "ai_relevance": 100,
+    "ecom_relevance": 30,
+    "tags": [
+      "ml",
+      "llm",
+      "agents",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "развитие языковых моделей",
+      "применение ИИ в робототехнике",
+      "прогнозы развития ИИ-технологий",
+      "новые бизнес-модели с ИИ"
+    ],
+    "rationale": "Канал фокусируется на новостях и достижениях в области ИИ, включая развитие языковых моделей, их применение в робототехнике и новые бизнес-модели. Темы e-commerce и платежей затрагиваются косвенно, в контексте будущих трансформаций бизнес-моделей.",
+    "last_activity_at": "1768314601000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 1317688519,
+    "title": "Запуски Плюса [NDA]",
+    "username": "",
+    "url": "",
+    "total_score": 69,
+    "ai_relevance": 60,
+    "ecom_relevance": 80,
+    "tags": [
+      "partnerships",
+      "retail",
+      "marketplaces",
+      "ai",
+      "product"
+    ],
+    "topics": [
+      "запуски сервисов Яндекса",
+      "управление подписками",
+      "объединение аккаунтов",
+      "AI-функции в контентных сервисах"
+    ],
+    "rationale": "Канал фокусируется на запусках и обновлениях сервисов Яндекса (в том числе связанных с подписками и управлением аккаунтами), а также сообщает о внедрении AI-функций в контентные сервисы. Акцент больше на e-commerce и продуктовых новостях, чем на чистом AI.",
+    "last_activity_at": "1767096561000000",
+    "selection_reason": "score >= 60 + priority tags"
+  },
+  {
+    "channel_id": 2997789637,
+    "title": "[NDA] Нейросервисы: материалы, новости, обновления",
+    "username": "",
+    "url": "",
+    "total_score": 76,
+    "ai_relevance": 80,
+    "ecom_relevance": 70,
+    "tags": [
+      "payments",
+      "subscriptions",
+      "marketplace",
+      "product"
+    ],
+    "topics": [
+      "подписки на AI-сервисы",
+      "тарифы и оплата AI-услуг",
+      "размещение сервиса на маркетплейсе"
+    ],
+    "rationale": "Канал освещает запуск подписки на AI-сервис (Нейроюрист), описывает тарифы и способы оплаты, а также размещение сервиса на маркетплейсе Облака — это сочетает темы AI и e-commerce/платежей.",
+    "last_activity_at": "1768460461000000",
+    "selection_reason": "score >= 70"
+  },
+  {
+    "channel_id": 1935988068,
+    "title": "Kumar & Solo",
+    "username": "solokumi",
+    "url": "https://t.me/solokumi",
+    "total_score": 78,
+    "ai_relevance": 85,
+    "ecom_relevance": 70,
+    "tags": [
+      "ai",
+      "agents",
+      "marketing",
+      "product",
+      "news",
+      "automation"
+    ],
+    "topics": [
+      "использование AI в маркетинге",
+      "создание и настройка AI-агентов",
+      "автоматизация бизнес-процессов",
+      "инструменты для создания контента и лендингов",
+      "оптимизация видимости бизнеса в нейросетях"
+    ],
+    "rationale": "Канал активно освещает применение AI в маркетинге и продажах, включает руководства по работе с AI-инструментами (Cursor, Claude Pro и др.), а также затрагивает темы автоматизации продаж и создания контента — это обеспечивает высокую релевантность по AI и существенную по e-commerce.",
+    "last_activity_at": "1768497586000000",
+    "selection_reason": "score >= 70"
+  },
+  {
+    "channel_id": 1274522612,
+    "title": "Алиса на Поиске: запуски, новости, эксперименты",
+    "username": "",
+    "url": "",
+    "total_score": 81,
+    "ai_relevance": 90,
+    "ecom_relevance": 70,
+    "tags": [
+      "ai",
+      "llm",
+      "product",
+      "news",
+      "ecom"
+    ],
+    "topics": [
+      "развитие ИИ-модели Алисы",
+      "улучшение качества поисковых ответов",
+      "расширение покрытия ИИ-ответов в e-commerce",
+      "эксперименты и релизы в поисковой системе"
+    ],
+    "rationale": "Канал фокусируется на развитии ИИ-модели Алисы в поисковой системе, включая эксперименты и улучшения качества ответов. Есть явная связь с e-commerce — упоминается работа со срезом ecom и интеграция ИИ-ответов в этот сегмент.",
+    "last_activity_at": "1768577703000000",
+    "selection_reason": "score >= 70"
+  },
+  {
+    "channel_id": 2130208495,
+    "title": "[NDA] Market Product News",
+    "username": "",
+    "url": "",
+    "total_score": 82,
+    "ai_relevance": 75,
+    "ecom_relevance": 90,
+    "tags": [
+      "ai",
+      "llm",
+      "payments",
+      "checkout",
+      "ecom",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "использование LLM в e-commerce",
+      "оптимизация чекаута",
+      "промокоды и акции",
+      "генерация описаний товаров с помощью AI",
+      "ретаргетинг и рекламные инструменты",
+      "платежные решения и сплит-оплата",
+      "локализация контента с помощью AI"
+    ],
+    "rationale": "Канал содержит множество новостей о внедрении AI-технологий (LLM) в процессы e-commerce — от генерации описаний до фильтрации контента и локализации. Также много информации о платежах, чекауте и продуктовых обновлениях в онлайн-торговле.",
+    "last_activity_at": "1768492436000000",
+    "selection_reason": "score >= 70"
+  },
+  {
+    "channel_id": 1811476804,
+    "title": "AI Product | Igor Akimov",
+    "username": "ai_product",
+    "url": "https://t.me/ai_product",
+    "total_score": 86,
+    "ai_relevance": 100,
+    "ecom_relevance": 70,
+    "tags": [
+      "agents",
+      "agentic",
+      "llm",
+      "product",
+      "news",
+      "payments",
+      "partnerships"
+    ],
+    "topics": [
+      "AI-агенты и их развитие",
+      "персонализация AI-агентов",
+      "новые продукты и обновления в сфере AI",
+      "протоколы для agentic commerce",
+      "использование LLM в разработке и бизнес-процессах",
+      "платежи и checkout в контексте AI"
+    ],
+    "rationale": "Канал активно освещает темы, связанные с AI-агентами, их функциональностью и применением, включая agentic commerce и интеграцию с платёжными системами. Много контента про новые продукты, обновления и рыночные сигналы в сфере AI.",
+    "last_activity_at": "1768599675000000",
+    "selection_reason": "score >= 70"
+  },
+  {
+    "channel_id": 1427782022,
+    "title": "ML for Value / Ваня Максимов",
+    "username": "ml4value",
+    "url": "https://t.me/ml4value",
+    "total_score": 90,
+    "ai_relevance": 95,
+    "ecom_relevance": 85,
+    "tags": [
+      "ml",
+      "llm",
+      "recsys",
+      "ecom",
+      "marketplaces",
+      "product",
+      "news"
+    ],
+    "topics": [
+      "рекомендации в e-commerce",
+      "нейросетевые модели в рексис",
+      "внедрение AI в маркетплейсы",
+      "исследования и прорывы в recsys",
+      "персонализация поиска и CRM",
+      "использование LLM в e-commerce"
+    ],
+    "rationale": "Канал фокусируется на применении ML и LLM в сфере e-commerce и рекомендаций (recsys), обсуждает технологические решения и тренды в маркетплейсах, включая внедрение AI-ассистентов и новых моделей рекомендаций.",
+    "last_activity_at": "1768548899000000",
+    "selection_reason": "score >= 70"
+  }
+]

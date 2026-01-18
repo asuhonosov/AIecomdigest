@@ -1,0 +1,33 @@
+# Secrets
+authorized_key*.json
+s3_key.json
+s3_credentials.txt
+.env
+
+# Cloud Function artifacts
+function.zip
+
+# Telethon session
+*.session
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+quick_deploy.py

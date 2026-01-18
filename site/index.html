@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Commerce Digest</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="grain-overlay"></div>
+    
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <span class="logo-icon">◈</span>
+                    <span class="logo-text">AI Commerce Digest</span>
+                </div>
+                <div class="header-meta">
+                    <span class="date-badge" id="digest-date">Loading...</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            
+            <!-- News of the Day -->
+            <section class="news-of-day-section" id="news-of-day" style="display: none;">
+                <!-- Заполняется из JS -->
+            </section>
+
+            <!-- Top Posts Grid -->
+            <section class="tops-section">
+                <div class="tops-grid">
+                    <div class="top-card">
+                        <div class="top-header">
+                            <span class="top-icon">🔥</span>
+                            <span class="top-title">Сегодня</span>
+                            <span class="top-count" id="count-day">0</span>
+                        </div>
+                        <div class="top-list" id="top-day"></div>
+                    </div>
+                    
+                    <div class="top-card">
+                        <div class="top-header">
+                            <span class="top-icon">📈</span>
+                            <span class="top-title">Неделя</span>
+                            <span class="top-count" id="count-week">0</span>
+                        </div>
+                        <div class="top-list" id="top-week"></div>
+                    </div>
+                    
+                    <div class="top-card">
+                        <div class="top-header">
+                            <span class="top-icon">🏆</span>
+                            <span class="top-title">Месяц</span>
+                            <span class="top-count" id="count-month">0</span>
+                        </div>
+                        <div class="top-list" id="top-month"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- All Today's Posts -->
+            <section class="posts-section">
+                <div class="section-header">
+                    <div class="section-label">
+                        <span class="label-icon">📋</span>
+                        Все посты за сегодня
+                    </div>
+                    <span class="posts-total" id="posts-total">0 постов</span>
+                </div>
+                <div class="posts-list" id="all-posts">
+                    <div class="loading">Загрузка...</div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <span class="footer-text">AIecomdigest • Автообновление каждый день</span>
+                <span class="footer-version">v2.1</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

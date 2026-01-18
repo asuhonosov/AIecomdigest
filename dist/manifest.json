@@ -1,0 +1,10 @@
+{
+  "name": "AI Commerce Digest",
+  "short_name": "AIDigest",
+  "description": "Персональный AI-брифинг по e-commerce, fintech и agentic commerce",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#00ff9d",
+  "icons": []
+}
